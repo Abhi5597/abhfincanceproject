@@ -1,0 +1,1 @@
+# Transformation of a list of dictionaries into a dictionary of lists.
